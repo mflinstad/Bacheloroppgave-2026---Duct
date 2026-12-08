@@ -17,10 +17,13 @@ modifisert refraktivitet og høydeprofiler.
 
 
 Arduino-koden lastes opp gjennom Arduino IDE. MATLAB-skriptene brukes til å
-importere CSV-filer, beregne høyde og refraktivitet, og lage figurer.
+importere CSV og Excel-filer, beregne høyde og refraktivitet, og lage figurer.
 
 Filbaner og filnavn kan måtte endres før skriptene kjøres.
 
 
 Deler av koden ble utviklet med støtte fra kunstig intelligens. Koden ble
 kontrollert manuelt, sammenlignet med teori og testet med faktiske måledata.
+
+Zip-filen inneholder all data som er benyttet i prosjektet og MATLAB-script som lager oversiktlige figurer.
+Filene i denne mappen er kun benyttet i etterarbeid for å produsere grafer. Hovedskriptet er benyttet til behandling av rådata.  
