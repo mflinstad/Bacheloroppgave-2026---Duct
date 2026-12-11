@@ -44,7 +44,7 @@ Filene i denne mappen er kun benyttet i etterarbeid for å produsere grafer. Hov
 1. Sett av/på-bryteren i på-stilling.
 2. Kontroller at sensorene leverer data, og at feilindikatoren ikke lyser.
 3. Trykk på knappen for å starte loggingen.
-4. Kontroller at loggeindikatoren viser at loggingen er aktiv.
+4. Kontroller at loggeindikatoren viser at loggingen er aktiv. Et grønt lys, den er klar, to grønne, den logger. Et rødt noe er feil.
 5. Vent noen sekunder før dronen tar av.
 
 ## Under flyvning
